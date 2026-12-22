@@ -23,7 +23,7 @@ You need Python 3.8 or later.
 **Claude Code**
 
 ```
-/plugin install sounds-like-code --marketplace itsanusrafiq/hi
+/plugin install sounds-like-code --marketplace itsanusrafiq/sounds-like-code
 ```
 
 **Codex, Antigravity and other agents that read `.agents/skills`**
@@ -31,7 +31,7 @@ You need Python 3.8 or later.
 Run this inside your project:
 
 ```bash
-git clone https://github.com/itsanusrafiq/hi /tmp/sounds-like-code
+git clone https://github.com/itsanusrafiq/sounds-like-code /tmp/sounds-like-code
 mkdir -p .agents/skills
 cp -r /tmp/sounds-like-code/skills/sounds-like-code .agents/skills/
 ```
