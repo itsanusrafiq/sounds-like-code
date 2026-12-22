@@ -1,0 +1,8 @@
+{
+  "name": "sounds-like-code",
+  "description": "A skill for people who dictate to coding agents",
+  "owner": { "name": "itsanusrafiq" },
+  "plugins": [
+    { "name": "sounds-like-code", "source": "./", "description": "Finds which code name a dictated word means, by sound." }
+  ]
+}
