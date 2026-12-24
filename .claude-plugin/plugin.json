@@ -1,7 +1,7 @@
 {
   "name": "sounds-like-code",
   "description": "Finds which file, function or setting a dictated name means, by sound. Reads Hindi, Urdu and English spelling.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": { "name": "itsanusrafiq" },
   "license": "MIT"
 }

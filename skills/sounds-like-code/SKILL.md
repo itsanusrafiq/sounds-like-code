@@ -26,7 +26,7 @@ Dictation keeps the sound of a name and loses its spelling. "कैश" is `cach
 |---|---|
 | `ONE` | Use that name. |
 | `SEVERAL` | Open each match and check it for the thing the user asked to change. Then use the next table. |
-| `NONE` | The word may be a translation (भुगतान for `payment`) or too garbled. Search by meaning. If that fails, ask. |
+| `NONE` | The word may be a translation (भुगतान for `payment`) or too garbled. Search by meaning. The output may list closest names: offer them as a question, and do not edit them on your own guess. |
 
 For `SEVERAL`:
 
@@ -36,7 +36,9 @@ For `SEVERAL`:
 | Only one match has the thing they asked for | Do the work there. Name the other match in your reply. |
 | Two or more matches have it | Change nothing yet. Ask which one. |
 
-A match that is more common, more central to the product, or closer in distance is still only one of the matches. Distance measures sound, and all of these sound the same.
+Before you edit, count the matches that have the thing they asked for. If the count is 2 or more and the user's words name no difference, your whole reply is the question below.
+
+"Site builder" being a more usual phrase than "cite builder" does not settle it, and neither does a docstring that fits the word you guessed. The user said a sound, and you chose the word. A match that is more common, more central to the product, or closer in distance is still only one of the matches. Distance measures sound, and all of these sound the same.
 
 ## How to ask
 
@@ -56,4 +58,4 @@ Reply in the script the user reads, if you know it. Dictation tools choose the s
 
 ## Limits
 
-The lookup knows Devanagari, Urdu script and English spelling. It matches sound only, so numbers, translated words and the choice between matches are yours to work out.
+The lookup knows Devanagari, Urdu script and English spelling. It also knows spelled letters ("यूआरएल" for `url`), digits (`v2`) and common short forms ("रिक्वेस्ट" for `req`). It matches sound only, so values, translated words and the choice between matches are yours to work out.

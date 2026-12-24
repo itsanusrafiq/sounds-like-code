@@ -1,0 +1,12 @@
+{
+  "description": "Reminds the agent to look names up by sound when a message is in Devanagari or Urdu script",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/dictated.py\"", "timeout": 5 }
+        ]
+      }
+    ]
+  }
+}
